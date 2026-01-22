@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Exam System</title>
+
+    <style>
+        /* Global Reset */
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        body{
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #5A63E0, #7A4CCB);
+            padding: 30px;
+        }
+
+        .container{
+            width: 100%;
+            max-width: 1000px;
+            background: rgba(255,255,255,0.18);
+            backdrop-filter: blur(12px);
+            border-radius: 20px;
+            padding: 50px;
+            border: 1px solid rgba(255,255,255,0.3);
+            text-align: center;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+            animation: fadein 1s ease forwards;
+            opacity: 0;
+        }
+
+        @keyframes fadein{
+            to{ opacity: 1; }
+        }
+
+        h1{
+            color: #fff;
+            font-size: 2.1rem;
+            margin-bottom: 25px;
+        }
+
+        /* Buttons */
+        .btn{
+            padding: 12px 28px;
+            border-radius: 50px;
+            text-decoration: none;
+            color: white;
+            font-size: 15px;
+            font-weight: 500;
+            margin: 10px;
+            display: inline-block;
+            transition: 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .btn-login{
+            background: linear-gradient(135deg, #6574F7, #4656E8);
+        }
+
+        .btn-register{
+            background: linear-gradient(135deg, #13D491, #0FBF81);
+        }
+
+        .btn:hover{
+            transform: scale(1.05);
+            box-shadow: 0 6px 18px rgba(0,0,0,0.28);
+        }
+
+        /* Feature Cards Layout */
+        .features{
+            margin-top: 40px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 25px;
+            padding: 10px;
+        }
+
+        .card{
+            background: rgba(255,255,255,0.25);
+            padding: 25px 20px;
+            border-radius: 18px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.35);
+            transition: 0.3s ease;
+            text-align: center;
+            min-height: 180px; /* Perfect alignment */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .card:hover{
+            transform: translateY(-7px);
+            box-shadow: 0 10px 24px rgba(0,0,0,0.28);
+        }
+
+        .card h3{
+            color: #fff;
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+
+        .card p{
+            color: rgba(255,255,255,0.88);
+            font-size: 0.95rem;
+            line-height: 1.4;
+        }
+
+        footer{
+            margin-top: 35px;
+            color: rgba(255,255,255,0.75);
+            font-size: 12px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Welcome to Online Exam System</h1>
+        <a href="login.php" class="btn btn-login">Login</a>
+        <a href="register.php" class="btn btn-register">Register</a>
+
+        <!-- Perfectly aligned, neat, aesthetic feature cards -->
+        <div class="features">
+
+            <div class="card">
+                <h3>Student Management</h3>
+                <p>Manage student accounts, profiles, and exam enrollment with ease and clarity.</p>
+            </div>
+
+            <div class="card">
+                <h3>Exam Creator</h3>
+                <p>Create and schedule exams with automatic question bank integration and timer setup.</p>
+            </div>
+
+            <div class="card">
+                <h3>Instant Results</h3>
+                <p>Students receive automatic grading, detailed analytics, and score breakdown instantly.</p>
+            </div>
+
+            <div class="card">
+                <h3>Secure Authentication</h3>
+                <p>Strong login system ensures secure access for students, teachers, and admins.</p>
+            </div>
+
+            <div class="card">
+                <h3>Teacher Dashboard</h3>
+                <p>Teachers can monitor exams, evaluate performance, generate reports, and track progress.</p>
+            </div>
+
+        </div>
+
+        <footer>© 2025 Online Exam System. All rights reserved.</footer>
+
+    </div>
+
+</body>
+</html>
